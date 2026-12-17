@@ -1,6 +1,6 @@
 # Crimson для Windows
 
-**[Скачать Crimson-Setup.exe](../../releases/latest/download/Crimson-Setup.exe)** · [Все выпуски и контрольные суммы](../../releases)
+**[Скачать Crimson-Setup.exe](https://github.com/GoodWorkOleg/Crimson-releases/releases/latest/download/Crimson-Setup.exe)** · [Все выпуски и контрольные суммы](https://github.com/GoodWorkOleg/Crimson-releases/releases)
 
 Версия 1.0.0 · RC03 · Windows x64. В этот выпуск входят лаунчер Crimson, игровой HUD и центр обновлений. Модуль «Ателье» временно отключён.
 
