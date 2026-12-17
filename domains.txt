@@ -1,0 +1,7 @@
+bolda-control-plane.crimson-control-plane.workers.dev
+goodworkoleg-admin.crimson-control-plane.workers.dev
+github.com
+raw.githubusercontent.com
+objects.githubusercontent.com
+github-releases.githubusercontent.com
+release-assets.githubusercontent.com
